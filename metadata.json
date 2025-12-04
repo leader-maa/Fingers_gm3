@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "king of jin dabao",
+  "description": "基于手势的交互粒子应用"
+}
